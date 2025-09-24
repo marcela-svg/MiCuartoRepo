@@ -20,6 +20,13 @@ def get_superheroes_marvel():
     rows = ["Spider-Man", "Iron Man", "Thor", "Hulk", "Black Widow", "Doctor Strange", "Black Panther", "Captain America"]
     return rows
 
+    @app.get("/cursosPlatzi")
+def get_superheroes_marvel():
+    rows = ["curso1", "curso2", "curso3","Curso 4"]
+    return rows
+
+
+pider-Man
 @app.get("/LOTRWarriors")
 def get_lotr_warriors():
     rows = ["Frodo", "Sam", "Gandalf", "Aragorn", "Legolas", "Gimli", "Boromir", "Gollum", "El anillo"]
